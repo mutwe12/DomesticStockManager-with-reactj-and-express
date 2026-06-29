@@ -1,0 +1,10 @@
+# Enable URL rewriting
+RewriteEngine On
+RewriteBase /
+
+# Ignore existing files and folders
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Redirect everything else to index.html (React)
+RewriteRule ^ index.html [L]
